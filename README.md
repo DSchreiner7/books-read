@@ -6,7 +6,7 @@
 < _Elements_ by Euclid\
 < _The Sketch Book_ by Irving\
 < _A Comprehensive Manual of Abhidhamma_ by Bodhi\
-< _Death of a Salesman_ by Miller\
+< _Death of a Salesman_ by Miller
 
 # Books I've Finished:
 ##
